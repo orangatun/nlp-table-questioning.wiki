@@ -1,18 +1,18 @@
 1. Application Setup:
-   - [] Initialize a Flask web application.
-   - [ ] Set up a MySQL database to store user queries and AI responses.
+   - [x] Initialize a Flask web application.
+   - [ ] Set up a MySQL database to store user queries and AI responses. [Currently SQLite]
 
 
 2. AI Integration:
-   - [ ] Integrate a simple AI model (e.g., a text classification model or a chatbot) into the application. You can use pretrained models from libraries like `transformers` or any other suitable library.
-   - [ ] The AI model should process user inputs and return responses that are displayed on the web interface.
+   - [x] Integrate a simple AI model (e.g., a text classification model or a chatbot) into the application. You can use pretrained models from libraries like `transformers` or any other suitable library.
+   - [x] The AI model should process user inputs and return responses that are displayed on the web interface.
 
 
 3. User Interface:
    - [ ] Create a simple and intuitive web interface where users can:
-     - [ ] Input data to interact with the AI model.
-     - [ ] View the AI model's responses.
-   - [ ] Include basic navigation and user feedback mechanisms.
+     - [x] Input data to interact with the AI model.
+     - [x] View the AI model's responses.
+   - [x] Include basic navigation and user feedback mechanisms.
 
 
 4. Database Interaction:
@@ -27,10 +27,10 @@
 6. Documentation and Code Quality:
    - [ ] Comment your code adequately to explain critical sections and logic.
    - [ ] Include a README file in your GitHub repository with:
-     - [ ] Instructions on how to set up and run the application.
+     - [x] Instructions on how to set up and run the application.
      - [ ] A brief description of the application's functionality.
      - [ ] Any necessary information about the AI model used.
 
 7. GitHub Repository:
-   - [ ] Push your code to a GitHub repository.
+   - [x] Push your code to a GitHub repository.
    - [ ] Ensure the repository is public and contains all necessary files to run the application, excluding sensitive information like database credentials.
