@@ -1,16 +1,16 @@
 1. Application Setup:
-   - [x] Initialize a Flask web application.
+   - [x] ~Initialize a Flask web application.~
    - [ ] Set up a MySQL database to store user queries and AI responses. [Currently SQLite]
 
 
 2. AI Integration:
-   - [x] Integrate a simple AI model (e.g., a text classification model or a chatbot) into the application. You can use pretrained models from libraries like `transformers` or any other suitable library.
+   - [x] ~Integrate a simple AI model (e.g., a text classification model or a chatbot) into the application. You can use pretrained models from libraries like `transformers` or any other suitable library.~
    - [x] The AI model should process user inputs and return responses that are displayed on the web interface.
 
 
 3. User Interface:
    - [x] Create a simple and intuitive web interface where users can:
-     - [x] Input data to interact with the AI model.
+     - [x] ~Input data to interact with the AI model.~
      - [x] View the AI model's responses.
    - [x] Include basic navigation and user feedback mechanisms.
 
@@ -32,5 +32,5 @@
      - [ ] Any necessary information about the AI model used.
 
 7. GitHub Repository:
-   - [x] Push your code to a GitHub repository.
-   - [ ] Ensure the repository is public and contains all necessary files to run the application, excluding sensitive information like database credentials.
+   - [x] ~Push your code to a GitHub repository.~
+   - [x] Ensure the repository is public and contains all necessary files to run the application, excluding sensitive information like database credentials.
