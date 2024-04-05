@@ -1,6 +1,6 @@
 1. Application Setup:
    - [x] ~Initialize a Flask web application.~
-   - [ ] Set up a MySQL database to store user queries and AI responses. [Currently SQLite]
+   - [x] Set up a MySQL database to store user queries and AI responses. [Currently SQLite]
 
 
 2. AI Integration:
@@ -16,7 +16,7 @@
 
 
 4. Database Interaction:
-   - [ ] Store user inputs and AI responses in the MySQL database.
+   - [x] Store user inputs and AI responses in the MySQL database. [Currently SQLite]
    - [ ] Implement functionality to retrieve past interactions from the database and display them on the website.
 
 
