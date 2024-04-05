@@ -9,7 +9,7 @@
 
 
 3. User Interface:
-   - [ ] Create a simple and intuitive web interface where users can:
+   - [x] Create a simple and intuitive web interface where users can:
      - [x] Input data to interact with the AI model.
      - [x] View the AI model's responses.
    - [x] Include basic navigation and user feedback mechanisms.
