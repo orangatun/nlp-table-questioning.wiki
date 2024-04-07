@@ -5,19 +5,19 @@
 
 2. AI Integration:
    - [x] ~Integrate a simple AI model (e.g., a text classification model or a chatbot) into the application. You can use pretrained models from libraries like `transformers` or any other suitable library.~
-   - [x] The AI model should process user inputs and return responses that are displayed on the web interface.
+   - [x] ~The AI model should process user inputs and return responses that are displayed on the web interface.~
 
 
 3. User Interface:
-   - [x] Create a simple and intuitive web interface where users can:
+   - [x] ~Create a simple and intuitive web interface where users can:~
      - [x] ~Input data to interact with the AI model.~
-     - [x] View the AI model's responses.
-   - [x] Include basic navigation and user feedback mechanisms.
+     - [x] ~View the AI model's responses.~
+   - [x] ~Include basic navigation and user feedback mechanisms.~
 
 
 4. Database Interaction:
    - [x] Store user inputs and AI responses in the MySQL database. [Currently SQLite]
-   - [ ] Implement functionality to retrieve past interactions from the database and display them on the website.
+   - [x] ~Implement functionality to retrieve past interactions from the database and display them on the website.~
 
 
 5. Error Handling and Validation:
