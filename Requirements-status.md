@@ -26,10 +26,10 @@
 
 6. Documentation and Code Quality:
    - [x] ~Comment your code adequately to explain critical sections and logic.~
-   - [ ] Include a README file in your GitHub repository with:
+   - [x] ~Include a README file in your GitHub repository with:~
      - [x] ~Instructions on how to set up and run the application.~
      - [x] ~A brief description of the application's functionality.~
-     - [ ] Any necessary information about the AI model used.
+     - [x] ~Any necessary information about the AI model used.~
 
 7. GitHub Repository:
    - [x] ~Push your code to a GitHub repository.~
