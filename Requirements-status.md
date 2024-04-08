@@ -25,12 +25,12 @@
    - [ ] Validate user inputs to ensure they meet expected formats or criteria before processing.
 
 6. Documentation and Code Quality:
-   - [ ] Comment your code adequately to explain critical sections and logic.
+   - [x] ~Comment your code adequately to explain critical sections and logic.~
    - [ ] Include a README file in your GitHub repository with:
-     - [x] Instructions on how to set up and run the application.
-     - [ ] A brief description of the application's functionality.
+     - [x] ~Instructions on how to set up and run the application.~
+     - [x] ~A brief description of the application's functionality.~
      - [ ] Any necessary information about the AI model used.
 
 7. GitHub Repository:
    - [x] ~Push your code to a GitHub repository.~
-   - [x] Ensure the repository is public and contains all necessary files to run the application, excluding sensitive information like database credentials.
+   - [x] ~Ensure the repository is public and contains all necessary files to run the application, excluding sensitive information like database credentials.~
