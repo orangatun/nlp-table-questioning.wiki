@@ -11,3 +11,6 @@ There are tiny bugs that have been left in, due to time constraints. Here are so
 
 3. Asking questions before uploading a file. It's fixable in several ways: disabling the questions input till a file exists, or handling the exception.
 > <img width="719" alt="image" src="https://github.com/orangatun/nlp-table-questioning/assets/34887793/ca70129d-af2e-4f6e-a3a6-57fc38daa4fc"> <img width="719" alt="image" src="https://github.com/orangatun/nlp-table-questioning/assets/34887793/41675721-8ed4-4fc2-8296-8c4bb5743618">
+
+4. User is not in the app context, but is still in the session after restart of app. This leads to interesting view
+<img width="720" alt="image" src="https://github.com/orangatun/nlp-table-questioning/assets/34887793/a07bb316-ecd2-45ca-9636-27184502179a">
